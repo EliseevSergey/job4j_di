@@ -4,17 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d939d81f-b7b7-425b-8261-b52b40e5dda3" name="Changes" comment="bla bla">
-      <change afterPath="$PROJECT_DIR$/Dockerfile" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/dbnavigator.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dbnavigator.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_10_02_2024,_22_47_[Changes]/shelved.patch" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_10_02_2024__22_47__Changes_.xml" beforeDir="false" />
+    <list default="true" id="d939d81f-b7b7-425b-8261-b52b40e5dda3" name="Changes" comment="Java version down 18&gt;17 due to maven:3.8.5-openjdk-17">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/ru/job4j/aop/BeforeAndAfterLoggingAspect.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ru/job4j/aop/BeforeAndAfterLoggingAspect.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/ru/job4j/di/demo/annotationbased/MainAppAnnotationBased.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ru/job4j/di/demo/annotationbased/MainAppAnnotationBased.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/ru/job4j/di/demo/javacodebased/Config.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ru/job4j/di/demo/javacodebased/Config.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/ru/job4j/di/demo/xmlbased/MainAppXmlBased.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ru/job4j/di/demo/xmlbased/MainAppXmlBased.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -64,7 +56,7 @@
       <recent name="$PROJECT_DIR$/src/main/java/ru/job4j/di/demo/annotation" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.Main">
+  <component name="RunManager" selected="Application.ru.job4j.di.Main">
     <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="ru.job4j.di.demo.lifecycle.Main" />
       <module name="job4j_di" />
@@ -117,12 +109,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="MainXmlApp" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="ru.job4j.di.demo.annotation.MainXmlApp" />
+    <configuration name="ru.job4j.di.Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="ru.job4j.di.Main" />
       <module name="job4j_di" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="ru.job4j.di.demo.annotation.*" />
+          <option name="PATTERN" value="ru.job4j.di.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -132,11 +124,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.ru.job4j.di.Main" />
         <item itemvalue="Application.Main" />
         <item itemvalue="Application.MainAppJavaCodeBased" />
         <item itemvalue="Application.MainAppAnnotationBased" />
         <item itemvalue="Application.MainAppXmlBased" />
-        <item itemvalue="Application.MainXmlApp" />
       </list>
     </recent_temporary>
   </component>
@@ -170,7 +162,21 @@
       <option name="project" value="LOCAL" />
       <updated>1707632220026</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="3. Dockerfile + maven [#505041]">
+      <created>1796905009732</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1796905009732</updated>
+    </task>
+    <task id="LOCAL-00005" summary="Java version down 18&gt;17 due to maven:3.8.5-openjdk-17">
+      <created>1796912146654</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1796912146654</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -188,6 +194,8 @@
     <MESSAGE value="2. DI, IoC, Beans, BeanFactory, ApplicationContext [#505070]" />
     <MESSAGE value="4. Конфигурация контейнера [#505072 #480425]" />
     <MESSAGE value="bla bla" />
-    <option name="LAST_COMMIT_MESSAGE" value="bla bla" />
+    <MESSAGE value="3. Dockerfile + maven [#505041]" />
+    <MESSAGE value="Java version down 18&gt;17 due to maven:3.8.5-openjdk-17" />
+    <option name="LAST_COMMIT_MESSAGE" value="Java version down 18&gt;17 due to maven:3.8.5-openjdk-17" />
   </component>
 </project>
