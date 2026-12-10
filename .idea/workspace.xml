@@ -4,15 +4,17 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d939d81f-b7b7-425b-8261-b52b40e5dda3" name="Changes" comment="5. Bean definitions [#505075 #480878]">
-      <change afterPath="$PROJECT_DIR$/src/main/java/ru/job4j/aop/BeforeAndAfterLoggingAspect.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/ru/job4j/aop/Comment.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/ru/job4j/aop/Config.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/ru/job4j/aop/Main.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/ru/job4j/aop/ProcessComment.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/log4j.properties" afterDir="false" />
+    <list default="true" id="d939d81f-b7b7-425b-8261-b52b40e5dda3" name="Changes" comment="bla bla">
+      <change afterPath="$PROJECT_DIR$/Dockerfile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dbnavigator.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dbnavigator.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_10_02_2024,_22_47_[Changes]/shelved.patch" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_10_02_2024__22_47__Changes_.xml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ru/job4j/aop/BeforeAndAfterLoggingAspect.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ru/job4j/aop/BeforeAndAfterLoggingAspect.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ru/job4j/di/demo/annotationbased/MainAppAnnotationBased.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ru/job4j/di/demo/annotationbased/MainAppAnnotationBased.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ru/job4j/di/demo/javacodebased/Config.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ru/job4j/di/demo/javacodebased/Config.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ru/job4j/di/demo/xmlbased/MainAppXmlBased.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ru/job4j/di/demo/xmlbased/MainAppXmlBased.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -40,17 +42,17 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "RunOnceActivity.OpenProjectViewOnStart": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "project.structure.last.edited": "Modules",
-    "project.structure.proportion": "0.0",
-    "project.structure.side.proportion": "0.0",
-    "settings.editor.selected.configurable": "org.infernus.idea.checkstyle.CheckStyleConfigurable"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;org.infernus.idea.checkstyle.CheckStyleConfigurable&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CreateClassDialog.RecentsKey">
       <recent name="ru.job4j.di.demo.javacodebased" />
@@ -64,11 +66,11 @@
   </component>
   <component name="RunManager" selected="Application.Main">
     <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="ru.job4j.aop.Main" />
+      <option name="MAIN_CLASS_NAME" value="ru.job4j.di.demo.lifecycle.Main" />
       <module name="job4j_di" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="ru.job4j.aop.*" />
+          <option name="PATTERN" value="ru.job4j.di.demo.lifecycle.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -168,21 +170,7 @@
       <option name="project" value="LOCAL" />
       <updated>1707632220026</updated>
     </task>
-    <task id="LOCAL-00004" summary="5. Bean definitions [#505075 #480878]">
-      <created>1707767810367</created>
-      <option name="number" value="00004" />
-      <option name="presentableId" value="LOCAL-00004" />
-      <option name="project" value="LOCAL" />
-      <updated>1707767810367</updated>
-    </task>
-    <task id="LOCAL-00005" summary="5. Bean definitions [#505075 #480878]">
-      <created>1708197409110</created>
-      <option name="number" value="00005" />
-      <option name="presentableId" value="LOCAL-00005" />
-      <option name="project" value="LOCAL" />
-      <updated>1708197409110</updated>
-    </task>
-    <option name="localTasksCounter" value="6" />
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -200,7 +188,6 @@
     <MESSAGE value="2. DI, IoC, Beans, BeanFactory, ApplicationContext [#505070]" />
     <MESSAGE value="4. Конфигурация контейнера [#505072 #480425]" />
     <MESSAGE value="bla bla" />
-    <MESSAGE value="5. Bean definitions [#505075 #480878]" />
-    <option name="LAST_COMMIT_MESSAGE" value="5. Bean definitions [#505075 #480878]" />
+    <option name="LAST_COMMIT_MESSAGE" value="bla bla" />
   </component>
 </project>

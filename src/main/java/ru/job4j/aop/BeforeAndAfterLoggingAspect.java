@@ -19,7 +19,7 @@ public class BeforeAndAfterLoggingAspect {
         Signature signature = joinPoint.getSignature();
         Object[] args = joinPoint.getArgs();
         String methodName = signature.toShortString();
-        LOG.info("Вызван метод:  {}", methodName );
+        LOG.info("Вызван метод:  {}", methodName);
         LOG.info("аргументы: {}", args);
     }
 
